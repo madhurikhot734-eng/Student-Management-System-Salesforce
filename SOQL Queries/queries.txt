@@ -1,0 +1,25 @@
+-- Retrieve all students
+
+SELECT Id, Name FROM Student__c
+
+------------------------------------------------
+
+-- Retrieve students with Course
+
+SELECT Name, Student_ID__c, Course__r.Name
+FROM Student__c
+
+------------------------------------------------
+
+-- Count Students
+
+SELECT Count()
+FROM Student__c
+
+------------------------------------------------
+
+-- Active Students
+
+SELECT Name
+FROM Student__c
+WHERE Status__c='Active'
